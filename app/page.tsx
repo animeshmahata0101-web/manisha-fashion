@@ -20,6 +20,7 @@ import Marquee from "@/components/Marquee";
 import ProductCard from "@/components/ProductCard";
 import Reveal from "@/components/Reveal";
 import TryTheLook from "@/components/TryTheLook";
+import RunwayLookbook from "@/components/RunwayLookbook";
 import PickKurti from "@/components/PickKurti";
 import Rail from "@/components/Rail";
 import MuseReels from "@/components/MuseReels";
@@ -79,6 +80,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      <RunwayLookbook />
       <TryTheLook />
       <PickKurti />
       <Rail />

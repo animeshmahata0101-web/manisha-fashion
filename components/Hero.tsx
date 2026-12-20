@@ -68,8 +68,8 @@ export default function Hero() {
           doorstep delivery, easy payment options, and hassle-free returns & exchange.
         </p>
         <div className="hero-ctas hero-fade">
-          <a href="#looks" className="btn btn-primary">
-            <Play size={15} /> Try the Look
+          <a href="#runway" className="btn btn-primary">
+            <Play size={15} /> Walk the Runway
           </a>
           <Link href="/shop/" className="btn btn-outline">
             Browse the Rail <ArrowRight size={16} />
